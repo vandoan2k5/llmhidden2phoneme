@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llm-intent"
+version = "0.1.0"
+description = "Pipeline for probing Qwen hidden states on interleaved Vietnamese-English text"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "accelerate>=1.10.0",
+    "datasets>=4.0.0",
+    "scikit-learn>=1.7.0",
+    "torch>=2.8.0",
+    "tqdm>=4.67.0",
+    "transformers>=4.56.0",
+    "wrapt>=1.17.3",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
